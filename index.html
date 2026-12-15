@@ -13,8 +13,8 @@
   <title>Night Meadow</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Inter:wght@400;600;700&family=Philosopher:wght@700&family=Cormorant+Garamond:ital,wght@1,600;1,700&display=swap" rel="stylesheet">
-  <script type="module" crossorigin src="./assets/index-Dc27iiSu.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-DasFgIP3.css">
+  <script type="module" crossorigin src="./assets/index-DbGZwRpp.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BYfpyJra.css">
 </head>
 <body>
   <div class="wrap">
@@ -58,6 +58,17 @@
           <span></span><small></small>
         </button>
         <span id="wave" hidden></span>
+        <button id="autoFire" type="button" aria-pressed="false" aria-keyshortcuts="R" title="Auto fire · R" hidden>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2"/><path d="M12 0v7m0 10v7M0 12h7m10 0h7"/>
+          </svg>Auto <span>Off</span>
+        </button>
+        <dialog id="conversation" aria-labelledby="speaker" aria-describedby="speech">
+          <small>◆ &nbsp; Story paused</small>
+          <h2 id="speaker"></h2>
+          <p id="speech"></p>
+          <button type="button" autofocus>Continue</button>
+        </dialog>
         <div class="touchbar">
           <button class="tbtn" id="fsB" type="button" aria-label="Fullscreen" hidden>&#x26F6;</button>
           <button class="tbtn" id="pauseB" type="button" aria-label="Pause">&#10074;&#10074;</button>

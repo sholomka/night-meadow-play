@@ -13,8 +13,8 @@
   <title>Night Meadow</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Inter:wght@400;600;700&family=Philosopher:wght@700&family=Cormorant+Garamond:ital,wght@1,600;1,700&display=swap" rel="stylesheet">
-  <script type="module" crossorigin src="./assets/index-DbGZwRpp.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BYfpyJra.css">
+  <script type="module" crossorigin src="./assets/index-VGt9262R.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-B1Znuxe2.css">
 </head>
 <body>
   <div class="wrap">
@@ -61,7 +61,7 @@
         <button id="autoFire" type="button" aria-pressed="false" aria-keyshortcuts="R" title="Auto fire · R" hidden>
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
             <circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2"/><path d="M12 0v7m0 10v7M0 12h7m10 0h7"/>
-          </svg>Auto <span>Off</span>
+          </svg>Auto <span>Off</span><kbd class="kb" aria-hidden="true">R</kbd>
         </button>
         <dialog id="conversation" aria-labelledby="speaker" aria-describedby="speech">
           <small>◆ &nbsp; Story paused</small>
@@ -113,6 +113,7 @@
         </div>
         <div class="over" id="pauseO">
           <h2>The dark waits</h2>
+          <p class="keys kb">P / Esc — pause · M — sound<br><span id="combatKeys"></span></p>
           <p><span class="kb">P or click the field — return to the dark</span><span class="tc">Tap the field and the dark moves on</span></p>
         </div>
         <div class="over scroll" id="deadO">
@@ -167,7 +168,6 @@
           </div>
         </div>
       </div>
-      <p class="keys"><span class="kb">P / Esc — pause. M — sound. </span><span class="tc">Pause, sound and fullscreen buttons sit in the field corner. </span><span id="combatKeys"></span></p>
     </div>
   </div>
   <dialog id="settings" class="settings" aria-labelledby="settingsTitle">
